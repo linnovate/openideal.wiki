@@ -27,6 +27,9 @@ NGINX_VHOST_PRESET=drupal8
 4. Enter the PHP container by doing make shell
 5. Execute this command in folder web/ to install drupal with the Openideal profile
 `drush si -y --account-name admin --account-pass 123 --account-mail my_mail@example.com --site-name "Openidea L" --db-url=mysql://drupal:drupal@mariadb/openideal idea`
+
+![image](https://user-images.githubusercontent.com/81759607/165248867-01ac0610-0165-4f73-ab1b-7f962c7d7742.png)
+
 6. Set correct owner to sites/default/files:
 `chown -R wodby:www-data sites/default/files/`
 
