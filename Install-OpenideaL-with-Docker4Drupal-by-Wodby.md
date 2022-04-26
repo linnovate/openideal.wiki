@@ -1,6 +1,6 @@
 ## Requirements
-You need PHP 7.4 and composer 2 installed on your computer(host)
-Docker and docker-compose should be properly installed to continue to next stage
+- You need PHP 7.4 and composer 2 installed on your computer(host)  
+- Docker and docker-compose should be properly installed to continue to next stage
 
 ## Download distribution
 Execute this command, which will download all files needed by the OpenideaL distribution inside the folder openideal/
