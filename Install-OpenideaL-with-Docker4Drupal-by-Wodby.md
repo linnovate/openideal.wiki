@@ -7,10 +7,10 @@ Execute this command, which will download all files needed by the OpenideaL dist
 1. `composer create-project linnovate/openideal-composer openideal`
 
 ## Dockerize the project with Docker4Drupal
-2. Download latest version of Docker4Drupal : https://wodby.com/docker4drupal
-2.1 Add files from docker4drupal to openideal folder
-2.2 Remove docker-compose.override.yml
-2.3 Edit .env, here only modified variable:
+2. Download latest version of Docker4Drupal : https://wodby.com/docker4drupal  
+2.1 Add files from docker4drupal to openideal folder  
+2.2 Remove docker-compose.override.yml  
+2.3 Edit .env, here only modified variable:  
 ```
 PROJECT_NAME=openideal
 PROJECT_BASE_URL=openideal.docker.localhost
