@@ -13,18 +13,18 @@ The technologies used in OpenIdeaL (PHP 7.4, MySQL 5.x) 3.0.9 are not included b
 VirtualHost configuration
 
 `<VirtualHost *:9443>`  
-`ServerName openidea`  
-`DocumentRoot /var/www/openidea`  
+    `ServerName openidea`  
+    `DocumentRoot /var/www/openidea`  
   
-`SSLEngine on`  
-`SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt`  
-`SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key`  
+    `SSLEngine on`  
+    `SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt`  
+    `SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key`  
   
-`<Directory "/var/www/openidea">`  
-`Options FollowSymLinks`  
-`AllowOverride All`  
-`Require all granted`  
-`</Directory>`  
+    `<Directory "/var/www/openidea">`  
+        `Options FollowSymLinks`  
+        `AllowOverride All`  
+        `Require all granted`  
+    `</Directory>`  
   
 `</VirtualHost>`  
 
