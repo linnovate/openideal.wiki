@@ -15,17 +15,14 @@ VirtualHost configuration
 `<VirtualHost *:9443>`  
     `ServerName openidea`  
     `DocumentRoot /var/www/openidea`  
-  
     `SSLEngine on`  
     `SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt`  
     `SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key`  
-  
     `<Directory "/var/www/openidea">`  
         `Options FollowSymLinks`  
         `AllowOverride All`  
         `Require all granted`  
     `</Directory>`  
-  
 `</VirtualHost>`  
 
 * sudo nano /etc/apache2/ports.conf
