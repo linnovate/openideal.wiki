@@ -9,37 +9,40 @@ sudo a2enmod rewrite ssl
 sudo systemctl restart apache2
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt
 sudo nano /etc/apache2/sites-available/openidea.conf
-# VirtualHost configuration
-<VirtualHost *:9443>
-   ServerName openidea
-   DocumentRoot /var/www/openidea
 
-   SSLEngine on
-   SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt
-   SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
+VirtualHost configuration
 
-   <Directory "/var/www/openidea">
-      Options FollowSymLinks
-      AllowOverride All
-      Require all granted
-   </Directory>
+_<VirtualHost *:9443>_
+   _ServerName openidea_
+   _DocumentRoot /var/www/openidea_
 
-</VirtualHost>
+   _SSLEngine on_
+   _SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt_
+   _SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key_
+
+   _<Directory "/var/www/openidea">_
+      _Options FollowSymLinks_
+      _AllowOverride All_
+      _Require all granted_
+   _</Directory>_
+
+_</VirtualHost>_
 
 sudo nano /etc/apache2/ports.conf
-# Port 9443 Configuration
-Listen 80
 
-<IfModule ssl_module>
-	Listen 443
-	Listen 9443
-</IfModule>
+Port 9443 Configuration
 
-<IfModule mod_gnutls.c>
-	Listen 443
-	Listen 9443
-</IfModule>
+_Listen 80_
 
+_<IfModule ssl_module>_
+	_Listen 443_
+	_Listen 9443_
+_</IfModule>_
+
+_<IfModule mod_gnutls.c>_
+	_Listen 443_
+	_Listen 9443_
+_</IfModule>_
 
 sudo mkdir /var/www/openidea
 sudo a2ensite openidea.conf
@@ -74,6 +77,7 @@ sudo apt-get install mariadb-server
 sudo mysql_secure_installation
 sudo systemctl status mariadb
 sudo mariadb
+
 #SQL COMMANDS for MARIA DB SQL Client
 CREATE DATABASE openidea;
 GRANT ALL ON openidea.* TO 'openidea'@'%' IDENTIFIED BY 'openidea' WITH GRANT OPTION;
