@@ -75,7 +75,7 @@ Port 9443 Configuration
 * sudo systemctl status mariadb
 * sudo mariadb
 
-#SQL COMMANDS for MARIA DB SQL Client
+# SQL COMMANDS for MARIA DB SQL Client
 * CREATE DATABASE openidea;
 * GRANT ALL ON openidea.* TO 'openidea'@'%' IDENTIFIED BY 'openidea' WITH GRANT OPTION;
 * FLUSH PRIVILEGES;
