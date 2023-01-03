@@ -29,17 +29,17 @@ VirtualHost configuration
 
 Port 9443 Configuration
 
-`__Listen 80__`
-
-`__<IfModule ssl_module>__`
-	`__Listen 443__`
-	`__Listen 9443__`
-`__</IfModule>__`
-
-`__<IfModule mod_gnutls.c>__`
-	`__Listen 443__`
-	`__Listen 9443__`
-`__</IfModule>__`
+`Listen 80`  
+  
+`<IfModule ssl_module>`  
+`Listen 443`  
+`Listen 9443`  
+`</IfModule>`  
+  
+`<IfModule mod_gnutls.c>`  
+`Listen 443`  
+`Listen 9443`  
+`</IfModule>`  
 
 * sudo mkdir /var/www/openidea
 * sudo a2ensite openidea.conf
@@ -76,10 +76,10 @@ Port 9443 Configuration
 * sudo mariadb
 
 #SQL COMMANDS for MARIA DB SQL Client
-`CREATE DATABASE openidea;`
-`GRANT ALL ON openidea.* TO 'openidea'@'%' IDENTIFIED BY 'openidea' WITH GRANT OPTION;`
-`FLUSH PRIVILEGES;`
-`EXIT;`
+* CREATE DATABASE openidea;
+* GRANT ALL ON openidea.* TO 'openidea'@'%' IDENTIFIED BY 'openidea' WITH GRANT OPTION;
+* FLUSH PRIVILEGES;
+* EXIT;
 
 # Install OpenIdeaL
 * cd /var/www
