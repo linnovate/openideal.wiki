@@ -17,7 +17,7 @@ PROJECT_BASE_URL=openideal.docker.localhost
 DB_NAME=openideal
 
 MARIADB_TAG=10.7-3.19.0 // You can use any version of mariadb
-PHP_TAG=7.4-dev-4.36.0
+PHP_TAG=7.4-dev-4.38.5
 NGINX_VHOST_PRESET=drupal8
 ```
 ## Pull & start containers
